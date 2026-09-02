@@ -23,7 +23,16 @@ const About = () => {
         </div>
 
         <div className="grid md:grid-cols-2 gap-10 items-center mb-16">
-          <img src={salonImg} alt="Salon interior" className="rounded-xl shadow-gold-soft" />
+          <img
+            src={salonImg}
+            alt={`Interior of ${SPA.name} nail salon in Aiken, SC with pedicure spa chairs and manicure stations`}
+            width={1920}
+            height={1088}
+            loading="lazy"
+            decoding="async"
+            className="rounded-xl shadow-gold-soft w-full h-auto"
+          />
+
           <div>
             <h2 className="font-display text-2xl mb-4">A calm, refined retreat in Aiken.</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
