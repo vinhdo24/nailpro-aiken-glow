@@ -5,4 +5,5 @@
   <url><loc>https://nailproinaiken.us/gallery</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://nailproinaiken.us/about</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://nailproinaiken.us/links</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://nailproinaiken.us/book</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
