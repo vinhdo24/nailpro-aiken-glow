@@ -44,6 +44,12 @@ export const Seo = ({
       { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"], opens: "10:00", closes: "18:00" },
       { "@type": "OpeningHoursSpecification", dayOfWeek: ["Friday", "Saturday"], opens: "09:30", closes: "18:00" },
     ],
+    sameAs: [
+      LINKS.facebook,
+      LINKS.google,
+      LINKS.instagram,
+      LINKS.yelp,
+    ].filter(Boolean),
     areaServed: "Aiken, SC",
   };
 
