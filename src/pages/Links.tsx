@@ -28,7 +28,7 @@ const Links = () => {
       />
       <section className="container mx-auto px-4 py-14 max-w-md">
         <div className="text-center mb-8">
-          <h1 className="font-display text-3xl text-gold-gradient mb-1">{SPA.name}</h1>
+          <h1 className="font-display text-3xl text-gold-gradient mb-1">{SPA.name} Links — Book, Call &amp; Directions</h1>
           <p className="text-sm text-muted-foreground">{SPA.tagline}</p>
         </div>
 
