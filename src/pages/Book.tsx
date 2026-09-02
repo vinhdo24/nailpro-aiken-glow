@@ -11,9 +11,10 @@ const Book = () => {
   return (
     <>
       <Seo
-        title={`Book Appointment — ${SPA.name}`}
-        description="Book your nail appointment online — instant confirmation."
+        title={`Book Appointment Online — ${SPA.name} Aiken, SC`}
+        description={`Book your nail appointment online at ${SPA.name}, 407 Fabian Dr, Aiken, SC. Manicures, pedicures, acrylic, SNS & waxing. Instant confirmation or call ${SPA.phone}.`}
         path="/book"
+        image="https://nailproinaiken.us/og-image.jpg"
         breadcrumbs={[{ name: "Home", url: "/" }, { name: "Book", url: "/book" }]}
       />
       <section className="container mx-auto px-4 py-8">
