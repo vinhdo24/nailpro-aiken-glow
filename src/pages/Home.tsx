@@ -18,7 +18,15 @@ const featured = [
   { title: "Nail Extensions", img: extensions, desc: "Acrylic, Solar, Gel X — flawless full sets." },
 ];
 
-const galleryPreview = [manicure, pedicure, gel, extensions, waxing, lash];
+const galleryPreview = [
+  { src: manicure, alt: "Manicure service at Nail Pro & Spa in Aiken, SC" },
+  { src: pedicure, alt: "Luxury spa pedicure in Aiken, SC" },
+  { src: gel, alt: "Gel polish manicure in Aiken, SC" },
+  { src: extensions, alt: "Acrylic nail extensions full set in Aiken, SC" },
+  { src: waxing, alt: "Waxing service at a nail salon in Aiken, SC" },
+  { src: lash, alt: "Eyelash extensions in Aiken, SC" },
+];
+
 
 const Home = () => (
   <>
@@ -81,7 +89,7 @@ const Home = () => (
             className="group rounded-xl overflow-hidden border border-border bg-card shadow-gold-soft hover:shadow-gold transition-luxury"
           >
             <div className="aspect-[4/3] overflow-hidden">
-              <img src={f.img} alt={f.title} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-luxury" />
+              <img src={f.img} alt={`${f.title} at Nail Pro & Spa, Aiken SC`} loading="lazy" decoding="async" width={800} height={600} className="w-full h-full object-cover group-hover:scale-105 transition-luxury" />
             </div>
             <div className="p-6">
               <h3 className="font-display text-xl mb-2">{f.title}</h3>
@@ -107,8 +115,9 @@ const Home = () => (
           <Link to="/about"><Button variant="outline" className="border-gold/40">More about us</Button></Link>
         </motion.div>
         <div className="grid grid-cols-2 gap-3">
-          <img src={manicure} alt="Manicure" className="rounded-lg aspect-square object-cover" loading="lazy" />
-          <img src={pedicure} alt="Pedicure" className="rounded-lg aspect-square object-cover mt-8" loading="lazy" />
+          <img src={manicure} alt="Manicure at Nail Pro & Spa in Aiken, SC" width={600} height={600} className="rounded-lg aspect-square object-cover" loading="lazy" decoding="async" />
+          <img src={pedicure} alt="Spa pedicure at Nail Pro & Spa in Aiken, SC" width={600} height={600} className="rounded-lg aspect-square object-cover mt-8" loading="lazy" decoding="async" />
+
         </div>
       </div>
     </section>
@@ -121,7 +130,7 @@ const Home = () => (
       </div>
       <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
         {galleryPreview.map((g, i) => (
-          <img key={i} src={g} alt={`Gallery ${i + 1}`} loading="lazy" className="rounded-lg aspect-square object-cover hover:opacity-90 transition-smooth" />
+          <img key={i} src={g.src} alt={g.alt} loading="lazy" decoding="async" width={600} height={600} className="rounded-lg aspect-square object-cover hover:opacity-90 transition-smooth" />
         ))}
       </div>
       <div className="text-center mt-8">
