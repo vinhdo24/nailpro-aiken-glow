@@ -11,6 +11,7 @@ const NAV = [
   { to: "/gallery", label: "Gallery" },
   { to: "/about", label: "About Us" },
   { to: "/links", label: "Links" },
+  { to: "/book", label: "Book" },
 ];
 
 export const Header = () => {
