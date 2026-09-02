@@ -1,5 +1,5 @@
 import { Helmet } from "react-helmet-async";
-import { SPA } from "@/components/sections/data";
+import { SPA, LINKS } from "@/components/sections/data";
 
 const SITE = "https://nailproinaiken.us";
 
