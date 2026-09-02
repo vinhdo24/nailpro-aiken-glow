@@ -54,25 +54,23 @@ export const SERVICE_MENU: ServiceCategory[] = [
       {
         label: "Acrylic",
         items: [
-          { name: "Full Set", price: "$45" },
-          { name: "Fill", price: "$30" },
-          { name: "Pink & White Full Set", price: "$60" },
-          { name: "Pink & White Fill", price: "$45" },
+          { name: "Full Set", price: "$55" },
+          { name: "Fill", price: "$45" },
+          { name: "Ombre", price: "$65" },
         ],
       },
       {
-        label: "Solar / SNS",
+        label: "Solar",
         items: [
-          { name: "Solar Full Set", price: "$65" },
-          { name: "Solar Fill", price: "$50" },
-          { name: "Dip Powder", price: "$45" },
+          { name: "Pink & White Full Set", price: "$65" },
+          { name: "Pink & White Fill", price: "$55" },
         ],
       },
       {
-        label: "Gel X / Builder",
+        label: "SNS",
         items: [
-          { name: "Gel X Full Set", price: "$55" },
-          { name: "Builder Gel", price: "$50" },
+          { name: "Full Set", price: "$50" },
+          { name: "Natural Nail", price: "$45", desc: "Extra for length and shape." },
         ],
       },
     ],
