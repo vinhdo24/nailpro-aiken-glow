@@ -115,8 +115,9 @@ const Home = () => (
           <Link to="/about"><Button variant="outline" className="border-gold/40">More about us</Button></Link>
         </motion.div>
         <div className="grid grid-cols-2 gap-3">
-          <img src={manicure} alt="Manicure" className="rounded-lg aspect-square object-cover" loading="lazy" />
-          <img src={pedicure} alt="Pedicure" className="rounded-lg aspect-square object-cover mt-8" loading="lazy" />
+          <img src={manicure} alt="Manicure at Nail Pro & Spa in Aiken, SC" width={600} height={600} className="rounded-lg aspect-square object-cover" loading="lazy" decoding="async" />
+          <img src={pedicure} alt="Spa pedicure at Nail Pro & Spa in Aiken, SC" width={600} height={600} className="rounded-lg aspect-square object-cover mt-8" loading="lazy" decoding="async" />
+
         </div>
       </div>
     </section>
