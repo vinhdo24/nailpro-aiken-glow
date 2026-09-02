@@ -18,14 +18,14 @@ export const SPA = {
 
 export const LINKS = {
   website: "/",
-  google: "https://share.google/",
-  facebook: "https://facebook.com/",
-  instagram: "https://instagram.com/",
-  yelp: "https://yelp.com/",
-  reviewGoogle: "https://g.page/r/review",
-  reviewYelp: "https://yelp.com/writeareview",
-  reviewFacebook: "https://facebook.com/reviews",
-  messenger: "https://m.me/",
+  google: "", // TODO: add real Google Business Profile URL
+  facebook: "https://facebook.com/nailproinaiken",
+  instagram: "", // TODO: add real Instagram URL
+  yelp: "", // TODO: add real Yelp URL
+  reviewGoogle: "", // TODO: add Google review link (g.page/r/...)
+  reviewYelp: "", // TODO: add Yelp review link
+  reviewFacebook: "https://facebook.com/nailproinaiken/reviews",
+  messenger: "https://m.me/nailproinaiken",
   facebookPageId: "",
 };
 
@@ -36,30 +36,24 @@ export type ServiceCategory =
 
 export const SERVICE_MENU: ServiceCategory[] = [
   {
-    id: "pedicure",
-    label: "Pedicure",
-    layout: "detailed",
-    items: [
-      { name: "Basic Pedicure", price: "$35", desc: "Soak, shaping, cuticle care, massage and polish." },
-      { name: "Deluxe Pedicure", price: "$45", desc: "Basic + sugar scrub and hydrating mask." },
-      { name: "Luxury Spa Pedicure", price: "$55", desc: "Deluxe + paraffin wax, hot stone massage and collagen socks." },
-      { name: "Gel Pedicure", price: "$50", desc: "Long-lasting gel polish with full pedicure service." },
-    ],
-  },
-  {
-    id: "manicure",
-    label: "Manicure",
+    id: "manicure-pedicure",
+    label: "Manicure & Pedicure",
     layout: "detailed",
     items: [
       { name: "Basic Manicure", price: "$20", desc: "Shaping, cuticle treatment, hand massage and polish." },
-      { name: "Gel Manicure", price: "$35", desc: "Premium gel polish that lasts 2–3 weeks chip-free." },
-      { name: "French Manicure", price: "$30", desc: "Classic French tips with regular or gel polish." },
-      { name: "Spa Manicure", price: "$40", desc: "Manicure with sugar scrub, mask and extended massage." },
+      { name: "Basic Pedicure", price: "$35", desc: "Soak, shaping, cuticle care, massage and polish." },
+      { name: "Basic Manicure & Pedicure", price: "$55", desc: "Our most popular combo — full hand and foot care." },
+      { name: "Basic Pedicure + Gel Manicure w/ Color", price: "$70", desc: "Complete pedicure with long-lasting gel color on hands." },
+      { name: "Deluxe Pedicure", price: "$50", desc: "Basic pedicure + sugar scrub and hydrating mask." },
+      { name: "Luxury Spa Pedicure", price: "$55", desc: "Deluxe + paraffin wax, hot stone massage and collagen socks." },
+      { name: "Gel Pedicure", price: "$50", desc: "Long-lasting gel polish with full pedicure service." },
+      { name: "Manicure with Gel Color", price: "$35", desc: "Premium gel polish that lasts 2–3 weeks chip-free." },
+      { name: "Manicure with Gel French", price: "$40", desc: "Classic French tips in chip-free gel." },
     ],
   },
   {
     id: "enhancements",
-    label: "Enhancements",
+    label: "Nail Enhancements",
     layout: "list",
     groups: [
       {
@@ -95,21 +89,16 @@ export const SERVICE_MENU: ServiceCategory[] = [
     items: [
       { name: "Polish Change (Hands)", price: "$12" },
       { name: "Polish Change (Feet)", price: "$15" },
-      { name: "Gel Polish Add-On", price: "$15" },
+      { name: "Gel Color on Toes", price: "$20+" },
+      { name: "Gel Color on Hands", price: "$20+" },
+      { name: "Take Off + Basic Manicure", price: "$30+" },
+      { name: "Nail Take Off + Gel Color", price: "$35" },
+      { name: "Gel Soak Off w/ Gel Color", price: "$35" },
+      { name: "Paraffin Wax", price: "$7" },
+      { name: "Hot Stone", price: "$5" },
+      { name: "Cut Down / Nail Repair", price: "$3+" },
+      { name: "French or American", price: "$5+" },
       { name: "Nail Art (per nail)", price: "$3+" },
-      { name: "French Tips Add-On", price: "$5" },
-      { name: "Nail Repair", price: "$5" },
-    ],
-  },
-  {
-    id: "kids",
-    label: "Kids & Students",
-    layout: "compact",
-    items: [
-      { name: "Kids Manicure (under 10)", price: "$15" },
-      { name: "Kids Pedicure (under 10)", price: "$25" },
-      { name: "Student Manicure", price: "$18" },
-      { name: "Student Pedicure", price: "$30" },
     ],
   },
   {
@@ -118,20 +107,26 @@ export const SERVICE_MENU: ServiceCategory[] = [
     layout: "compact",
     items: [
       { name: "Eyebrow", price: "$10" },
-      { name: "Upper Lip", price: "$8" },
+      { name: "Lip", price: "$6" },
+      { name: "Sideburns", price: "$10" },
       { name: "Chin", price: "$10" },
-      { name: "Full Face", price: "$35" },
-      { name: "Underarm", price: "$20" },
+      { name: "Facial", price: "$35" },
+      { name: "Under Arms", price: "$25" },
+      { name: "Bikini", price: "$35" },
+      { name: "Full Legs", price: "$50" },
+      { name: "Half Legs", price: "$30" },
+      { name: "Full Arms", price: "$35" },
+      { name: "Half Arms", price: "$25" },
+      { name: "Back", price: "$45" },
+      { name: "Chest", price: "$30" },
     ],
   },
   {
-    id: "additional",
-    label: "Additional",
+    id: "eyelash",
+    label: "Eyelash",
     layout: "compact",
     items: [
-      { name: "Eyelash Extensions", price: "$35+" },
-      { name: "Lash Lift & Tint", price: "$45" },
-      { name: "Paraffin Wax Treatment", price: "$10" },
+      { name: "Eyelash Extensions", price: "$35" },
     ],
   },
 ];
@@ -168,7 +163,13 @@ export const trackLink = (label: string, href: string) => {
     window.dataLayer.push({ event: "link_click", label, href });
     window.gtag?.("event", "link_click", { label, href });
   } catch { /* no-op */ }
-  if (typeof window !== "undefined") window.open(href, "_blank", "noopener,noreferrer");
+  if (href && typeof window !== "undefined") {
+    if (href.startsWith("tel:") || href.startsWith("mailto:")) {
+      window.location.href = href;
+    } else {
+      window.open(href, "_blank", "noopener,noreferrer");
+    }
+  }
 };
 
 export const buildBookingUrl = (source: string) => {
@@ -183,13 +184,23 @@ export const buildBookingUrl = (source: string) => {
   }
 };
 
+// Client-side navigation to /book — registered once inside the Router (SiteLayout).
+let routerNavigate: ((to: string) => void) | null = null;
+export const setRouterNavigate = (fn: (to: string) => void) => {
+  routerNavigate = fn;
+};
+
 export const openBooking = (source: string) => {
   try {
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ event: "booking_click", source });
     window.gtag?.("event", "booking_click", { source });
   } catch { /* no-op */ }
-  if (typeof window !== "undefined") {
-    window.location.href = `/book?source=${encodeURIComponent(source)}`;
+  if (typeof window === "undefined") return;
+  const to = `/book?source=${encodeURIComponent(source)}`;
+  if (routerNavigate) {
+    routerNavigate(to); // instant in-app navigation, no reload
+  } else {
+    window.location.href = to;
   }
 };

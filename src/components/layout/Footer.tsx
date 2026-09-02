@@ -17,10 +17,12 @@ export const Footer = () => {
               className="w-9 h-9 rounded-full border border-gold/40 flex items-center justify-center hover:bg-gold/10 transition-smooth">
               <Facebook className="w-4 h-4 text-gold" />
             </button>
-            <button onClick={() => trackLink("footer_ig", LINKS.instagram)} aria-label="Instagram"
-              className="w-9 h-9 rounded-full border border-gold/40 flex items-center justify-center hover:bg-gold/10 transition-smooth">
-              <Instagram className="w-4 h-4 text-gold" />
-            </button>
+            {LINKS.instagram && (
+              <button onClick={() => trackLink("footer_ig", LINKS.instagram)} aria-label="Instagram"
+                className="w-9 h-9 rounded-full border border-gold/40 flex items-center justify-center hover:bg-gold/10 transition-smooth">
+                <Instagram className="w-4 h-4 text-gold" />
+              </button>
+            )}
           </div>
         </div>
 
@@ -33,6 +35,7 @@ export const Footer = () => {
             <li><Link to="/gallery" className="hover:text-gold">Gallery</Link></li>
             <li><Link to="/about" className="hover:text-gold">About Us</Link></li>
             <li><Link to="/links" className="hover:text-gold">All Links</Link></li>
+            <li><Link to="/book" className="hover:text-gold">Book Appointment</Link></li>
           </ul>
         </div>
 
