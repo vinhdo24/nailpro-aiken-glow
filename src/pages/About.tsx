@@ -44,6 +44,23 @@ const About = () => {
           </div>
         </div>
 
+        <figure className="mb-16">
+          <img
+            src={storefrontImg}
+            alt={`Storefront of ${SPA.name} at ${SPA.address}`}
+            width={1264}
+            height={843}
+            loading="lazy"
+            decoding="async"
+            className="rounded-xl shadow-gold-soft w-full h-auto"
+          />
+          <figcaption className="text-center text-sm text-muted-foreground mt-3">
+            Find us at {SPA.address} — free parking right in front.
+          </figcaption>
+        </figure>
+
+
+
         <div className="grid md:grid-cols-2 gap-10">
           <div className="space-y-4">
             <h3 className="font-display text-xl">Visit Us</h3>

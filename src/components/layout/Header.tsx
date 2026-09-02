@@ -25,11 +25,19 @@ export const Header = () => {
   return (
     <header className="fixed top-0 inset-x-0 z-40 glass-effect">
       <div className="container mx-auto px-4 h-16 flex items-center justify-between gap-4">
-        <Link to="/" className="flex-shrink-0">
+        <Link to="/" className="flex-shrink-0 flex items-center gap-2">
+          <img
+            src={logo}
+            alt={`${SPA.name} logo — nail salon in Aiken, SC`}
+            width={40}
+            height={40}
+            className="h-9 w-9 md:h-10 md:w-10 object-contain"
+          />
           <h1 className="font-display text-xl md:text-2xl text-gold-gradient font-semibold tracking-wide">
             {SPA.name}
           </h1>
         </Link>
+
 
         <nav className="hidden md:flex items-center gap-7">
           {NAV.map((n) => (
