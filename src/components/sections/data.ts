@@ -45,7 +45,7 @@ export const SERVICE_MENU: ServiceCategory[] = [
       { name: "Deluxe Pedicure", price: "$50", desc: "Basic pedicure + sugar scrub and hydrating mask." },
       { name: "Add Gel Polish", price: "$15", desc: "Upgrade any manicure or pedicure to long-lasting gel color." },
     ],
-  }
+  },
   {
     id: "enhancements",
     label: "Nail Enhancements",
