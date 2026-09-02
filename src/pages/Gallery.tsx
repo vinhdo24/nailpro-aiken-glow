@@ -9,15 +9,16 @@ import waxing from "@/assets/waxing-service.jpg";
 import lash from "@/assets/eyelash-service.jpg";
 
 const items = [
-  { src: hero, alt: "Salon interior" },
-  { src: manicure, alt: "Manicure" },
-  { src: pedicure, alt: "Luxury pedicure" },
-  { src: gel, alt: "Gel manicure" },
-  { src: extensions, alt: "Nail extensions" },
-  { src: pedicure2, alt: "Pedicure" },
-  { src: waxing, alt: "Waxing service" },
-  { src: lash, alt: "Eyelash service" },
+  { src: hero, alt: "Nail Pro & Spa salon interior in Aiken, SC" },
+  { src: manicure, alt: "Basic manicure service at a nail salon in Aiken, SC" },
+  { src: pedicure, alt: "Deluxe luxury pedicure with spa chair in Aiken, SC" },
+  { src: gel, alt: "Gel polish manicure done in Aiken, SC" },
+  { src: extensions, alt: "Acrylic nail extensions full set in Aiken, SC" },
+  { src: pedicure2, alt: "Basic pedicure service in Aiken, SC" },
+  { src: waxing, alt: "Eyebrow and facial waxing service in Aiken, SC" },
+  { src: lash, alt: "Eyelash extensions service in Aiken, SC" },
 ];
+
 
 const Gallery = () => (
   <>
@@ -40,8 +41,12 @@ const Gallery = () => (
             src={it.src}
             alt={it.alt}
             loading="lazy"
+            decoding="async"
+            width={600}
+            height={600}
             className="rounded-lg aspect-square object-cover hover:opacity-90 transition-smooth"
           />
+
         ))}
       </div>
     </section>
