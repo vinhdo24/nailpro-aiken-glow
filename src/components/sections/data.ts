@@ -42,13 +42,8 @@ export const SERVICE_MENU: ServiceCategory[] = [
     items: [
       { name: "Basic Manicure", price: "$20", desc: "Shaping, cuticle treatment, hand massage and polish." },
       { name: "Basic Pedicure", price: "$35", desc: "Soak, shaping, cuticle care, massage and polish." },
-      { name: "Basic Manicure & Pedicure", price: "$55", desc: "Our most popular combo — full hand and foot care." },
-      { name: "Basic Pedicure + Gel Manicure w/ Color", price: "$70", desc: "Complete pedicure with long-lasting gel color on hands." },
       { name: "Deluxe Pedicure", price: "$50", desc: "Basic pedicure + sugar scrub and hydrating mask." },
-      { name: "Luxury Spa Pedicure", price: "$55", desc: "Deluxe + paraffin wax, hot stone massage and collagen socks." },
-      { name: "Gel Pedicure", price: "$50", desc: "Long-lasting gel polish with full pedicure service." },
-      { name: "Manicure with Gel Color", price: "$35", desc: "Premium gel polish that lasts 2–3 weeks chip-free." },
-      { name: "Manicure with Gel French", price: "$40", desc: "Classic French tips in chip-free gel." },
+      { name: "Add Gel Polish", price: "$15", desc: "Upgrade any manicure or pedicure to long-lasting gel color." },
     ],
   },
   {
