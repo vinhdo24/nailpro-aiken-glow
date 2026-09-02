@@ -1,5 +1,5 @@
 import { Helmet } from "react-helmet-async";
-import { SPA } from "@/components/sections/data";
+import { SPA, LINKS } from "@/components/sections/data";
 
 const SITE = "https://nailproinaiken.us";
 
@@ -44,6 +44,12 @@ export const Seo = ({
       { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"], opens: "10:00", closes: "18:00" },
       { "@type": "OpeningHoursSpecification", dayOfWeek: ["Friday", "Saturday"], opens: "09:30", closes: "18:00" },
     ],
+    sameAs: [
+      LINKS.facebook,
+      LINKS.google,
+      LINKS.instagram,
+      LINKS.yelp,
+    ].filter(Boolean),
     areaServed: "Aiken, SC",
   };
 
