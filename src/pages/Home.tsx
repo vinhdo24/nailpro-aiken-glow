@@ -30,7 +30,13 @@ const galleryPreview = [
 
 const Home = () => (
   <>
-    <Seo includeLocalBusiness path="/" />
+    <Seo
+      includeLocalBusiness
+      path="/"
+      title="Nail Salon Aiken SC | Nail Pro & Spa — From $20"
+      description="Manicures from $20, pedicures from $35, acrylic, solar & SNS nails, waxing & eyelash extensions in Aiken, SC. Open Mon–Sat. Book online or call (803) 642-0096."
+    />
+
 
     {/* Hero */}
     <section className="relative min-h-[90vh] flex items-center overflow-hidden">
