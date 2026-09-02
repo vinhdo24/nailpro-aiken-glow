@@ -18,12 +18,12 @@ export const SPA = {
 
 export const LINKS = {
   website: "/",
-  google: "", // TODO: add real Google Business Profile URL
+  google: "https://share.google/bfq8qF6wUtqMZswaT",
   facebook: "https://facebook.com/nailproinaiken",
-  instagram: "", // TODO: add real Instagram URL
-  yelp: "", // TODO: add real Yelp URL
-  reviewGoogle: "", // TODO: add Google review link (g.page/r/...)
-  reviewYelp: "", // TODO: add Yelp review link
+  instagram: "https://www.instagram.com/nailproinaiken/",
+  yelp: "https://www.yelp.com/biz/nail-pro-and-spa-aiken-2",
+  reviewGoogle: "https://g.page/r/CYgpPUdfD-lhEAE/review",
+  reviewYelp: "https://www.yelp.com/writeareview/biz/MCPrwqALKSbNhGfMwPKArQ?review_origin=review-feed-war-widget",
   reviewFacebook: "https://facebook.com/nailproinaiken/reviews",
   messenger: "https://m.me/nailproinaiken",
   facebookPageId: "",
