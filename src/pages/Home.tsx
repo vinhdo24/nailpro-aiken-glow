@@ -95,7 +95,8 @@ const Home = () => (
               <h3 className="font-display text-xl mb-2">{f.title}</h3>
               <p className="text-sm text-muted-foreground mb-4">{f.desc}</p>
               <Link to="/services" className="text-gold text-sm inline-flex items-center hover:gap-2 gap-1 transition-all">
-                Learn more <ArrowRight className="w-3.5 h-3.5" />
+                View {f.title} details <ArrowRight className="w-3.5 h-3.5" />
+
               </Link>
             </div>
           </motion.article>

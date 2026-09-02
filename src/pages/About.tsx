@@ -18,7 +18,7 @@ const About = () => {
       <section className="container mx-auto px-4 py-14 max-w-5xl">
         <div className="text-center mb-12">
           <p className="text-gold uppercase tracking-[0.3em] text-xs mb-2">About Us</p>
-          <h1 className="font-display text-4xl md:text-5xl text-gold-gradient">{SPA.name}</h1>
+          <h1 className="font-display text-4xl md:text-5xl text-gold-gradient">About {SPA.name} — Nail Salon in Aiken, SC</h1>
           <div className="gold-divider w-32 mx-auto mt-3" />
         </div>
 
