@@ -1,7 +1,9 @@
 import { MapPin, Phone, Clock } from "lucide-react";
 import { Seo } from "@/components/seo/Seo";
 import { SPA } from "@/components/sections/data";
-import salonImg from "@/assets/hero-nails.jpg";
+import salonImg from "@/assets/gbp-cover.jpg";
+import storefrontImg from "@/assets/storefront.jpg";
+
 
 const About = () => {
   const mapEmbed = `https://www.google.com/maps?q=${encodeURIComponent(SPA.address)}&output=embed`;
