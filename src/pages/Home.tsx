@@ -18,7 +18,15 @@ const featured = [
   { title: "Nail Extensions", img: extensions, desc: "Acrylic, Solar, Gel X — flawless full sets." },
 ];
 
-const galleryPreview = [manicure, pedicure, gel, extensions, waxing, lash];
+const galleryPreview = [
+  { src: manicure, alt: "Manicure service at Nail Pro & Spa in Aiken, SC" },
+  { src: pedicure, alt: "Luxury spa pedicure in Aiken, SC" },
+  { src: gel, alt: "Gel polish manicure in Aiken, SC" },
+  { src: extensions, alt: "Acrylic nail extensions full set in Aiken, SC" },
+  { src: waxing, alt: "Waxing service at a nail salon in Aiken, SC" },
+  { src: lash, alt: "Eyelash extensions in Aiken, SC" },
+];
+
 
 const Home = () => (
   <>
