@@ -89,7 +89,7 @@ const Home = () => (
             className="group rounded-xl overflow-hidden border border-border bg-card shadow-gold-soft hover:shadow-gold transition-luxury"
           >
             <div className="aspect-[4/3] overflow-hidden">
-              <img src={f.img} alt={f.title} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-luxury" />
+              <img src={f.img} alt={`${f.title} at Nail Pro & Spa, Aiken SC`} loading="lazy" decoding="async" width={800} height={600} className="w-full h-full object-cover group-hover:scale-105 transition-luxury" />
             </div>
             <div className="p-6">
               <h3 className="font-display text-xl mb-2">{f.title}</h3>
@@ -129,7 +129,7 @@ const Home = () => (
       </div>
       <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
         {galleryPreview.map((g, i) => (
-          <img key={i} src={g} alt={`Gallery ${i + 1}`} loading="lazy" className="rounded-lg aspect-square object-cover hover:opacity-90 transition-smooth" />
+          <img key={i} src={g.src} alt={g.alt} loading="lazy" decoding="async" width={600} height={600} className="rounded-lg aspect-square object-cover hover:opacity-90 transition-smooth" />
         ))}
       </div>
       <div className="text-center mt-8">
