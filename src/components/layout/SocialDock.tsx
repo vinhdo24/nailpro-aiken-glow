@@ -41,7 +41,7 @@ export const SocialDock = () => {
     { label: "Instagram", href: LINKS.instagram, icon: <IGIcon /> },
     { label: "Google", href: LINKS.google, icon: <GoogleIcon /> },
     { label: "Yelp", href: LINKS.yelp, icon: <YelpIcon /> },
-  ];
+  ].filter((it) => !!it.href);
   return (
     <div className="fixed right-4 bottom-24 md:bottom-6 z-40 flex flex-col items-end gap-2">
       {open && items.map((it) => (

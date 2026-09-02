@@ -38,11 +38,17 @@ const Links = () => {
 
           <p className="text-xs uppercase tracking-widest text-muted-foreground text-center pt-4">Follow</p>
           <Btn onClick={() => trackLink("links_fb", LINKS.facebook)} icon={<Facebook className="w-4 h-4 text-[#1877F2]" />} label="Facebook" />
-          <Btn onClick={() => trackLink("links_ig", LINKS.instagram)} icon={<Instagram className="w-4 h-4 text-gold" />} label="Instagram" />
+          {LINKS.instagram && (
+            <Btn onClick={() => trackLink("links_ig", LINKS.instagram)} icon={<Instagram className="w-4 h-4 text-gold" />} label="Instagram" />
+          )}
 
           <p className="text-xs uppercase tracking-widest text-muted-foreground text-center pt-4">Leave a Review</p>
-          <Btn onClick={() => trackLink("review_google", LINKS.reviewGoogle)} icon={<Star className="w-4 h-4 text-gold fill-current" />} label="Review on Google" />
-          <Btn onClick={() => trackLink("review_yelp", LINKS.reviewYelp)} icon={<Star className="w-4 h-4 text-gold fill-current" />} label="Review on Yelp" />
+          {LINKS.reviewGoogle && (
+            <Btn onClick={() => trackLink("review_google", LINKS.reviewGoogle)} icon={<Star className="w-4 h-4 text-gold fill-current" />} label="Review on Google" />
+          )}
+          {LINKS.reviewYelp && (
+            <Btn onClick={() => trackLink("review_yelp", LINKS.reviewYelp)} icon={<Star className="w-4 h-4 text-gold fill-current" />} label="Review on Yelp" />
+          )}
           <Btn onClick={() => trackLink("review_fb", LINKS.reviewFacebook)} icon={<Star className="w-4 h-4 text-gold fill-current" />} label="Review on Facebook" />
         </div>
 
