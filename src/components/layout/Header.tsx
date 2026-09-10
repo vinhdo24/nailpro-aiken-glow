@@ -4,7 +4,7 @@ import { Menu, Phone, Calendar } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { SPA, openBooking } from "@/components/sections/data";
-import logo from "@/assets/logo-nailpro.png";
+import logo from "@/assets/logo-icon.png";
 
 
 const NAV = [
