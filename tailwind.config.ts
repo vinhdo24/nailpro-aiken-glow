@@ -19,12 +19,10 @@ export default {
 		},
 		extend: {
 			fontFamily: {
-				display: ['"Libre Baskerville"', 'Georgia', 'serif'],
-				body: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
+				display: ['"Playfair Display"', 'Georgia', 'serif'],
+				body: ['Raleway', 'system-ui', 'sans-serif'],
 			},
 			colors: {
-				emerald: 'hsl(var(--emerald))',
-				jade: 'hsl(var(--jade))',
 				gold: {
 					DEFAULT: 'hsl(var(--gold))',
 					light: 'hsl(var(--gold-light))',

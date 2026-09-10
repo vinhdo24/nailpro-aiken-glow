@@ -7,48 +7,46 @@
   .scrollbar-hide::-webkit-scrollbar { display: none; }
 }
 
-/* Nail Pro & Spa — Emerald Prestige Design System */
+/* Nail Pro & Spa — Luxury Gold + Cream Design System */
 @layer base {
   :root {
-    --background: 45 38% 96%;
-    --foreground: 158 52% 12%;
+    --background: 42 60% 98%;        /* warm cream #fdfcf8 */
+    --foreground: 0 0% 8%;           /* near black #141414 */
 
-    --card: 45 40% 98%;
-    --card-foreground: 158 52% 12%;
+    --card: 42 60% 99%;
+    --card-foreground: 0 0% 8%;
 
-    --popover: 45 40% 98%;
-    --popover-foreground: 158 52% 12%;
+    --popover: 42 60% 99%;
+    --popover-foreground: 0 0% 8%;
 
-    --primary: 158 86% 16%;
-    --primary-foreground: 45 38% 96%;
-    --emerald: 158 86% 16%;
-    --jade: 162 81% 26%;
-    --gold: 43 53% 54%;
-    --gold-light: 43 52% 70%;
-    --gold-dark: 40 57% 36%;
+    /* Luxury Gold */
+    --primary: 44 53% 54%;           /* #c9a84c */
+    --primary-foreground: 42 60% 98%;
+    --gold: 44 53% 54%;
+    --gold-light: 44 65% 70%;
+    --gold-dark: 40 55% 38%;
 
-    --secondary: 153 19% 90%;
-    --secondary-foreground: 158 52% 12%;
+    --secondary: 42 40% 94%;
+    --secondary-foreground: 0 0% 12%;
 
-    --muted: 45 20% 91%;
-    --muted-foreground: 157 15% 35%;
+    --muted: 42 30% 94%;
+    --muted-foreground: 0 0% 40%;
 
-    --accent: 43 53% 54%;
-    --accent-foreground: 158 86% 12%;
+    --accent: 44 53% 54%;
+    --accent-foreground: 42 60% 98%;
 
     --destructive: 0 65% 50%;
-    --destructive-foreground: 45 38% 96%;
+    --destructive-foreground: 42 60% 98%;
 
-    --border: 151 17% 80%;
-    --input: 151 17% 84%;
-    --ring: 43 53% 54%;
+    --border: 42 25% 88%;
+    --input: 42 25% 92%;
+    --ring: 44 53% 54%;
 
-    --radius: 0.375rem;
+    --radius: 0.5rem;
 
-    --gradient-gold: linear-gradient(135deg, hsl(43 52% 70%), hsl(43 53% 54%) 52%, hsl(40 57% 36%));
-    --gradient-emerald: linear-gradient(135deg, hsl(158 86% 12%), hsl(158 86% 16%) 50%, hsl(162 81% 26%));
-    --shadow-gold: 0 16px 36px -14px hsl(158 86% 10% / 0.38);
-    --shadow-gold-soft: 0 8px 24px -12px hsl(158 86% 10% / 0.24);
+    --gradient-gold: linear-gradient(135deg, hsl(44 65% 70%), hsl(44 53% 54%) 50%, hsl(40 55% 38%));
+    --shadow-gold: 0 10px 30px -8px hsl(44 53% 54% / 0.45);
+    --shadow-gold-soft: 0 4px 18px hsl(44 53% 54% / 0.18);
   }
 }
 
@@ -56,22 +54,20 @@
   * { @apply border-border; }
   body {
     @apply bg-background text-foreground;
-    font-family: 'IBM Plex Sans', system-ui, sans-serif;
-    font-weight: 400;
-    letter-spacing: 0;
+    font-family: 'Raleway', system-ui, sans-serif;
+    font-weight: 300;
   }
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Libre Baskerville', Georgia, serif;
-    font-weight: 700;
-    letter-spacing: 0;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 500;
+    @apply tracking-tight;
   }
 }
 
 @layer components {
   .glass-effect {
-    @apply backdrop-blur-md bg-background/90 border-b border-gold/30;
+    @apply backdrop-blur-md bg-background/75 border-b border-border/60;
   }
-  .bg-emerald-gradient { background: var(--gradient-emerald); }
   .bg-gold-gradient { background: var(--gradient-gold); }
   .text-gold-gradient {
     background: var(--gradient-gold);
@@ -97,13 +93,4 @@
   .shadow-luxury { box-shadow: var(--shadow-gold); }
   .shadow-glow { box-shadow: 0 0 30px hsl(var(--gold) / 0.4); }
   .shadow-soft { box-shadow: var(--shadow-gold-soft); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    scroll-behavior: auto !important;
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
 }

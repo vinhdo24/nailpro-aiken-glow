@@ -39,36 +39,36 @@ const Home = () => (
 
 
     {/* Hero */}
-    <section className="relative min-h-[calc(100vh-5rem)] flex items-end overflow-hidden border-b border-gold/30">
+    <section className="relative min-h-[90vh] flex items-center overflow-hidden">
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url(${heroImg})` }}
         role="img"
         aria-label="Luxury nail salon interior"
       >
-        <div className="absolute inset-0 bg-gradient-to-r from-emerald via-emerald/75 to-emerald/20" />
+        <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/60 to-background/30" />
       </div>
-      <div className="relative z-10 container mx-auto px-4 py-16 md:py-24">
+      <div className="relative z-10 container mx-auto px-4 py-16">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
-          className="max-w-3xl border-l border-gold pl-6 md:pl-10"
+          className="max-w-2xl"
         >
-          <p className="text-gold-light uppercase tracking-[0.2em] text-xs mb-4">{SPA.tagline}</p>
-          <h1 className="font-display text-4xl sm:text-5xl md:text-7xl mb-6 leading-tight text-primary-foreground">
-            <span className="text-gold-light">Nail Pro &amp; Spa</span>
-            <br />Aiken, South Carolina
+          <p className="text-gold uppercase tracking-[0.3em] text-xs mb-4">{SPA.tagline}</p>
+          <h1 className="font-display text-5xl md:text-7xl mb-6 leading-tight">
+            <span className="text-gold-gradient">Professional Nail Care</span>
+            <br />in Aiken, SC
           </h1>
-          <p className="text-base md:text-lg text-primary-foreground/85 mb-8 max-w-xl">
+          <p className="text-lg text-muted-foreground mb-8 max-w-xl">
             From signature manicures to luxury spa pedicures, discover an elevated experience designed for elegance and relaxation.
           </p>
           <div className="flex flex-col sm:flex-row gap-3">
-            <Button size="lg" onClick={() => openBooking("hero")} className="bg-gold text-emerald hover:bg-gold-light shadow-gold">
+            <Button size="lg" onClick={() => openBooking("hero")} className="bg-gold-gradient text-primary-foreground shadow-gold">
               <Calendar className="w-4 h-4 mr-2" /> Book Appointment
             </Button>
             <Link to="/services">
-              <Button size="lg" variant="outline" className="border-gold/70 bg-emerald/20 text-primary-foreground hover:bg-primary-foreground hover:text-primary">
+              <Button size="lg" variant="outline" className="border-gold/40 hover:bg-gold/10">
                 View Services <ArrowRight className="w-4 h-4 ml-2" />
               </Button>
             </Link>
@@ -92,7 +92,7 @@ const Home = () => (
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: i * 0.1 }}
-            className="group rounded-md overflow-hidden border border-border bg-card shadow-gold-soft hover:border-gold/70 hover:shadow-gold transition-luxury"
+            className="group rounded-xl overflow-hidden border border-border bg-card shadow-gold-soft hover:shadow-gold transition-luxury"
           >
             <div className="aspect-[4/3] overflow-hidden">
               <img src={f.img} alt={`${f.title} at Nail Pro & Spa, Aiken SC`} loading="lazy" decoding="async" width={800} height={600} className="w-full h-full object-cover group-hover:scale-105 transition-luxury" />
@@ -111,19 +111,19 @@ const Home = () => (
     </section>
 
     {/* About preview */}
-    <section className="bg-primary text-primary-foreground py-20 border-y border-gold/30">
+    <section className="bg-secondary/40 py-20">
       <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
         <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
           <p className="text-gold uppercase tracking-[0.3em] text-xs mb-3">About Us</p>
           <h2 className="font-display text-4xl mb-4">Where craftsmanship meets calm.</h2>
-          <p className="text-primary-foreground/75 mb-6 leading-relaxed">
+          <p className="text-muted-foreground mb-6 leading-relaxed">
             {SPA.name} is Aiken's destination for premium nail care. Our experienced technicians combine artistry with the highest standards of sanitation in a serene, beautifully designed space.
           </p>
-          <Link to="/about"><Button variant="outline" className="border-gold/70 text-primary-foreground hover:bg-gold hover:text-emerald">More about us</Button></Link>
+          <Link to="/about"><Button variant="outline" className="border-gold/40">More about us</Button></Link>
         </motion.div>
         <div className="grid grid-cols-2 gap-3">
-          <img src={manicure} alt="Manicure at Nail Pro & Spa in Aiken, SC" width={600} height={600} className="rounded-md aspect-square object-cover border border-gold/40" loading="lazy" decoding="async" />
-          <img src={pedicure} alt="Spa pedicure at Nail Pro & Spa in Aiken, SC" width={600} height={600} className="rounded-md aspect-square object-cover mt-8 border border-gold/40" loading="lazy" decoding="async" />
+          <img src={manicure} alt="Manicure at Nail Pro & Spa in Aiken, SC" width={600} height={600} className="rounded-lg aspect-square object-cover" loading="lazy" decoding="async" />
+          <img src={pedicure} alt="Spa pedicure at Nail Pro & Spa in Aiken, SC" width={600} height={600} className="rounded-lg aspect-square object-cover mt-8" loading="lazy" decoding="async" />
 
         </div>
       </div>
@@ -160,7 +160,7 @@ const Home = () => (
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.06 }}
-            className="rounded-md bg-card border border-border p-6 shadow-gold-soft"
+              className="rounded-xl bg-card border border-border p-6 shadow-gold-soft"
             >
               <div className="flex gap-0.5 mb-3 text-gold">
                 {[...Array(5)].map((_, j) => <Star key={j} className="w-4 h-4 fill-current" />)}
@@ -174,11 +174,11 @@ const Home = () => (
     </section>
 
     {/* Final CTA */}
-    <section className="bg-primary text-primary-foreground py-20 text-center border-t border-gold/30">
+    <section className="container mx-auto px-4 py-20 text-center">
       <Sparkles className="w-10 h-10 text-gold mx-auto mb-4" />
       <h2 className="font-display text-4xl md:text-5xl mb-4">Ready to be pampered?</h2>
-      <p className="text-primary-foreground/75 mb-6 max-w-xl mx-auto">Book your appointment in seconds — instant online confirmation.</p>
-      <Button size="lg" onClick={() => openBooking("home_final")} className="bg-gold text-emerald hover:bg-gold-light shadow-gold">
+      <p className="text-muted-foreground mb-6 max-w-xl mx-auto">Book your appointment in seconds — instant online confirmation.</p>
+      <Button size="lg" onClick={() => openBooking("home_final")} className="bg-gold-gradient text-primary-foreground shadow-gold">
         Book Online Now
       </Button>
     </section>

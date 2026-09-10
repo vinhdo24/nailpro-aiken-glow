@@ -34,7 +34,7 @@ const Gallery = () => (
         <h1 className="font-display text-4xl md:text-5xl text-gold-gradient">Our Work</h1>
         <div className="gold-divider w-32 mx-auto mt-3" />
       </div>
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
+      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
         {items.map((it, i) => (
           <img
             key={i}
@@ -44,7 +44,7 @@ const Gallery = () => (
             decoding="async"
             width={600}
             height={600}
-            className="rounded-md aspect-square object-cover border border-border hover:border-gold hover:scale-[1.02] transition-smooth"
+            className="rounded-lg aspect-square object-cover hover:opacity-90 transition-smooth"
           />
 
         ))}

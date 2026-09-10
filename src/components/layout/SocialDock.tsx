@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { Facebook, Plus, X } from "lucide-react";
 import { LINKS, trackLink } from "@/components/sections/data";
-import { Button } from "@/components/ui/button";
 
 const IGIcon = () => (
   <svg viewBox="0 0 24 24" className="w-5 h-5">
@@ -38,7 +37,7 @@ const YelpIcon = () => (
 export const SocialDock = () => {
   const [open, setOpen] = useState(false);
   const items = [
-    { label: "Facebook", href: LINKS.facebook, icon: <Facebook className="w-5 h-5 text-primary" /> },
+    { label: "Facebook", href: LINKS.facebook, icon: <Facebook className="w-5 h-5 text-[#1877F2]" /> },
     { label: "Instagram", href: LINKS.instagram, icon: <IGIcon /> },
     { label: "Google", href: LINKS.google, icon: <GoogleIcon /> },
     { label: "Yelp", href: LINKS.yelp, icon: <YelpIcon /> },
@@ -46,25 +45,22 @@ export const SocialDock = () => {
   return (
     <div className="fixed right-4 bottom-24 md:bottom-6 z-40 flex flex-col items-end gap-2">
       {open && items.map((it) => (
-        <Button
-          variant="outline"
-          size="icon"
+        <button
           key={it.label}
           onClick={() => trackLink(`dock_${it.label.toLowerCase()}`, it.href)}
           aria-label={it.label}
-          className="w-11 h-11 rounded-md bg-background shadow-gold-soft border-primary/20 hover:scale-105 transition-smooth"
+          className="w-11 h-11 rounded-full bg-background shadow-gold-soft border border-border flex items-center justify-center hover:scale-110 transition-smooth"
         >
           {it.icon}
-        </Button>
+        </button>
       ))}
-      <Button
-        size="icon"
+      <button
         onClick={() => setOpen(!open)}
         aria-label={open ? "Close social" : "Open social"}
-        className="w-12 h-12 rounded-md bg-primary text-primary-foreground hover:bg-jade shadow-gold hover:scale-105 transition-smooth"
+        className="w-12 h-12 rounded-full bg-gold-gradient text-primary-foreground flex items-center justify-center shadow-gold hover:scale-110 transition-smooth"
       >
         {open ? <X className="w-5 h-5" /> : <Plus className="w-5 h-5" />}
-      </Button>
+      </button>
     </div>
   );
 };

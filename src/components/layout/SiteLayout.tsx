@@ -19,7 +19,7 @@ export const SiteLayout = () => {
     <div className="min-h-screen flex flex-col">
       <ScrollToTop />
       <Header />
-      <main className="flex-1 pt-20 pb-20 md:pb-0">
+      <main className="flex-1 pt-16 pb-20 md:pb-0">
         <Outlet />
       </main>
       <Footer />

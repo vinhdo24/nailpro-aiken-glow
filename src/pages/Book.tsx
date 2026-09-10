@@ -27,7 +27,7 @@ const Book = () => {
           </p>
         </div>
 
-        <div className="rounded-md overflow-hidden border border-gold/30 shadow-gold-soft bg-card">
+        <div className="rounded-xl overflow-hidden border border-border shadow-gold-soft bg-card">
           <iframe
             src={url}
             title="Online booking"
