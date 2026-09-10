@@ -11,7 +11,7 @@ const Services = () => (
       breadcrumbs={[{ name: "Home", url: "/" }, { name: "Services", url: "/services" }]}
     />
 
-    <section className="container mx-auto px-4 py-14 max-w-4xl">
+    <section className="container mx-auto px-4 py-14 md:py-20 max-w-5xl">
       <div className="text-center mb-12">
         <p className="text-gold uppercase tracking-[0.3em] text-xs mb-2">Menu</p>
         <h1 className="font-display text-4xl md:text-5xl mb-3 text-gold-gradient">Services & Pricing</h1>
@@ -23,7 +23,7 @@ const Services = () => (
 
       <div className="space-y-14">
         {SERVICE_MENU.map((cat) => (
-          <section key={cat.id} id={cat.id}>
+          <section key={cat.id} id={cat.id} className="rounded-md border border-border bg-card p-6 md:p-8 shadow-gold-soft">
             <h2 className="font-display text-2xl md:text-3xl mb-1">{cat.label}</h2>
             <div className="gold-divider mb-6" />
 
@@ -76,7 +76,7 @@ const Services = () => (
         ))}
       </div>
 
-      <div className="mt-16 p-6 rounded-xl bg-secondary/60 border border-border">
+      <div className="mt-16 p-6 rounded-md bg-secondary/60 border border-border">
         <h3 className="font-display text-xl mb-3">Salon Policies</h3>
         <ul className="text-sm text-muted-foreground space-y-1.5 list-disc list-inside">
           {SALON_POLICY.map((p) => <li key={p}>{p}</li>)}

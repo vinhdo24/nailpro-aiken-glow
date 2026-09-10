@@ -30,7 +30,7 @@ const About = () => {
             height={1088}
             loading="lazy"
             decoding="async"
-            className="rounded-xl shadow-gold-soft w-full h-auto"
+            className="rounded-md border border-gold/30 shadow-gold-soft w-full h-auto"
           />
 
           <div>
@@ -52,7 +52,7 @@ const About = () => {
             height={843}
             loading="lazy"
             decoding="async"
-            className="rounded-xl shadow-gold-soft w-full h-auto"
+            className="rounded-md border border-gold/30 shadow-gold-soft w-full h-auto"
           />
           <figcaption className="text-center text-sm text-muted-foreground mt-3">
             Find us at {SPA.address} — free parking right in front.
@@ -80,7 +80,7 @@ const About = () => {
           <iframe
             title="Salon location map"
             src={mapEmbed}
-            className="w-full h-72 rounded-xl border border-border"
+            className="w-full h-72 rounded-md border border-border shadow-gold-soft"
             loading="lazy"
           />
         </div>

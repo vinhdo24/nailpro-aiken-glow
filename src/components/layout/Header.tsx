@@ -25,23 +25,23 @@ export const Header = () => {
     }`;
 
   return (
-    <header className="fixed top-0 inset-x-0 z-40 glass-effect">
-      <div className="container mx-auto px-4 h-16 flex items-center justify-between gap-4">
+    <header className="fixed top-0 inset-x-0 z-40 glass-effect shadow-gold-soft">
+      <div className="container mx-auto px-4 h-20 flex items-center justify-between gap-4">
         <Link to="/" className="flex-shrink-0 flex items-center gap-2">
           <img
             src={logo}
             alt={`${SPA.name} logo — nail salon in Aiken, SC`}
             width={40}
             height={40}
-            className="h-9 w-9 md:h-10 md:w-10 object-contain"
+            className="h-11 w-11 md:h-12 md:w-12 object-contain border border-gold/40"
           />
-          <h1 className="font-display text-xl md:text-2xl text-gold-gradient font-semibold tracking-wide">
+          <h1 className="font-display text-lg md:text-xl text-primary font-bold">
             {SPA.name}
           </h1>
         </Link>
 
 
-        <nav className="hidden md:flex items-center gap-7">
+        <nav className="hidden md:flex items-center gap-6">
           {NAV.map((n) => (
             <NavLink key={n.to} to={n.to} end={n.to === "/"} className={linkClass}>
               {n.label}
@@ -51,14 +51,14 @@ export const Header = () => {
 
         <div className="hidden md:flex items-center gap-2">
           <a href={`tel:${SPA.phoneTel}`}>
-            <Button variant="outline" size="sm" className="border-gold/40 text-foreground hover:bg-gold/10">
+            <Button variant="outline" size="sm" className="border-primary/30 text-primary hover:bg-primary/5">
               <Phone className="w-4 h-4 mr-1.5" /> Call Us
             </Button>
           </a>
           <Button
             size="sm"
             onClick={() => openBooking("header_cta")}
-            className="bg-gold-gradient text-primary-foreground hover:opacity-90 shadow-gold-soft"
+            className="bg-primary text-primary-foreground hover:bg-jade shadow-gold-soft"
           >
             <Calendar className="w-4 h-4 mr-1.5" /> Book Now
           </Button>
