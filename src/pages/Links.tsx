@@ -1,18 +1,20 @@
 import { Calendar, MapPin, Phone, Facebook, Instagram, Star } from "lucide-react";
 import { Seo } from "@/components/seo/Seo";
 import { SPA, LINKS, openBooking, trackLink } from "@/components/sections/data";
+import { Button } from "@/components/ui/button";
 
 const Btn = ({ onClick, icon, label, accent = false }: { onClick: () => void; icon: React.ReactNode; label: string; accent?: boolean }) => (
-  <button
+  <Button
+    variant={accent ? "default" : "outline"}
     onClick={onClick}
-    className={`w-full flex items-center justify-center gap-2 py-3.5 rounded-full border transition-smooth ${
+    className={`w-full h-12 flex items-center justify-center gap-2 rounded-md transition-smooth ${
       accent
-        ? "bg-gold-gradient text-primary-foreground border-transparent shadow-gold"
-        : "border-gold/40 hover:bg-gold/10"
+        ? "bg-primary text-primary-foreground hover:bg-jade shadow-gold"
+        : "border-primary/30 text-primary hover:bg-primary/5"
     }`}
   >
     {icon} <span className="font-medium">{label}</span>
-  </button>
+  </Button>
 );
 
 const Links = () => {
@@ -37,7 +39,7 @@ const Links = () => {
           <Btn onClick={() => trackLink("links_call", `tel:${SPA.phoneTel}`)} icon={<Phone className="w-4 h-4 text-gold" />} label={SPA.phone} />
 
           <p className="text-xs uppercase tracking-widest text-muted-foreground text-center pt-4">Follow</p>
-          <Btn onClick={() => trackLink("links_fb", LINKS.facebook)} icon={<Facebook className="w-4 h-4 text-[#1877F2]" />} label="Facebook" />
+          <Btn onClick={() => trackLink("links_fb", LINKS.facebook)} icon={<Facebook className="w-4 h-4 text-primary" />} label="Facebook" />
           {LINKS.instagram && (
             <Btn onClick={() => trackLink("links_ig", LINKS.instagram)} icon={<Instagram className="w-4 h-4 text-gold" />} label="Instagram" />
           )}
@@ -56,7 +58,7 @@ const Links = () => {
           <p className="text-sm flex items-center gap-2 text-muted-foreground mb-3">
             <MapPin className="w-4 h-4 text-gold" /> {SPA.address}
           </p>
-          <iframe src={mapEmbed} title="Map" className="w-full h-48 rounded-xl border border-border" loading="lazy" />
+          <iframe src={mapEmbed} title="Map" className="w-full h-48 rounded-md border border-gold/30 shadow-gold-soft" loading="lazy" />
         </div>
       </section>
     </>
