@@ -96,7 +96,7 @@ export const Header = () => {
                   </Button>
                 </a>
                 <Button
-                  className="w-full bg-gold-gradient text-primary-foreground"
+                  className="w-full bg-primary text-primary-foreground hover:bg-jade"
                   onClick={() => { openBooking("mobile_menu"); setOpen(false); }}
                 >
                   <Calendar className="w-4 h-4 mr-1.5" /> Book Now

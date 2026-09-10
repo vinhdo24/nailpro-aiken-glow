@@ -84,7 +84,7 @@ const Services = () => (
       </div>
 
       <div className="text-center mt-12">
-        <Button size="lg" onClick={() => openBooking("services_page")} className="bg-gold-gradient text-primary-foreground shadow-gold">
+        <Button size="lg" onClick={() => openBooking("services_page")} className="bg-primary text-primary-foreground hover:bg-jade shadow-gold">
           Book Your Service
         </Button>
       </div>
