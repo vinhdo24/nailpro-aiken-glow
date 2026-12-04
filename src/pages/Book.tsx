@@ -31,7 +31,7 @@ const Book = () => {
           <iframe
             src={url}
             title="Online booking"
-            className="w-full h-[80vh] md:h-[85vh] border-0"
+            className="w-full h-[1100px] md:h-[85vh] md:min-h-[800px] border-0"
             loading="lazy"
             allow="payment; geolocation"
           />

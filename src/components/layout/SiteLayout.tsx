@@ -1,4 +1,4 @@
-import { Outlet, useNavigate } from "react-router-dom";
+import { Outlet, useNavigate, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
@@ -10,6 +10,7 @@ import { setRouterNavigate } from "@/components/sections/data";
 
 export const SiteLayout = () => {
   const navigate = useNavigate();
+  const isBook = useLocation().pathname === "/book";
 
   useEffect(() => {
     setRouterNavigate((to) => navigate(to));
@@ -19,13 +20,17 @@ export const SiteLayout = () => {
     <div className="min-h-screen flex flex-col">
       <ScrollToTop />
       <Header />
-      <main className="flex-1 pt-16 pb-20 md:pb-0">
+      <main className={`flex-1 pt-16 ${isBook ? "" : "pb-20 md:pb-0"}`}>
         <Outlet />
       </main>
       <Footer />
-      <SocialDock />
-      <MessengerButton />
-      <StickyBookingBar />
+      {!isBook && (
+        <>
+          <SocialDock />
+          <MessengerButton />
+          <StickyBookingBar />
+        </>
+      )}
     </div>
   );
 };
