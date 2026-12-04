@@ -34,8 +34,7 @@ const Book = () => {
           className="group mx-auto mb-4 flex w-full max-w-2xl items-center justify-center gap-3 rounded-xl bg-gold-gradient px-5 py-5 text-center shadow-gold transition-luxury hover:shadow-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
         >
           <span className="text-base font-semibold leading-snug text-primary-foreground md:text-lg">
-            👉 Tap here to open the full-screen booking page
-            <span className="md:hidden"> (for phone)</span>
+            Tap here to open the full-screen booking page
           </span>
           <Maximize2 className="h-5 w-5 shrink-0 text-primary-foreground" aria-hidden="true" />
         </a>
