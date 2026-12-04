@@ -27,17 +27,7 @@ const Book = () => {
           </p>
         </div>
 
-        <div className="rounded-xl overflow-hidden border border-border shadow-gold-soft bg-card">
-          <iframe
-            src={url}
-            title="Online booking"
-            className="w-full h-[1100px] md:h-[85vh] md:min-h-[800px] border-0"
-            loading="lazy"
-            allow="payment; geolocation"
-          />
-        </div>
-
-        <p className="text-center text-xs text-muted-foreground mt-4">
+        <p className="text-center text-xs text-muted-foreground mb-4">
           Trouble loading the form?{" "}
           <a
             href={url}
@@ -48,6 +38,16 @@ const Book = () => {
             Open in a new tab <ExternalLink className="w-3 h-3" />
           </a>
         </p>
+
+        <div className="rounded-xl overflow-hidden border border-border shadow-gold-soft bg-card">
+          <iframe
+            src={url}
+            title="Online booking"
+            className="w-full h-[1100px] md:h-[85vh] md:min-h-[800px] border-0"
+            loading="lazy"
+            allow="payment; geolocation"
+          />
+        </div>
       </section>
     </>
   );
